@@ -1,0 +1,29 @@
+{
+  "name": "care-matching-payouts-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight Care Visit Matching & Payouts Engine demo",
+  "scripts": {
+    "db:ping": "tsx src/db/ping.ts",
+    "dev": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build:lambda": "esbuild src/lambda.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/lambda.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@codegenie/serverless-express": "^5.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
